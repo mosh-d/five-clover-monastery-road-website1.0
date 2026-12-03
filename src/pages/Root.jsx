@@ -299,6 +299,11 @@ export default function RootLayout() {
         description:
           "Read the terms and conditions that apply to bookings and website use at Five Clover Hotel Monastery Road.",
       },
+      "/rewards": {
+        title: "Rewards | Five Clover Hotel Monastery Road",
+        description:
+          "Join our rewards programme free with your phone number and collect points on your stays at every Five Clover, Caritas Inn and Ring Ruby hotel.",
+      },
 
     };
 
